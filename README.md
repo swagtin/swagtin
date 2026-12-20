@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=swagtin&label=fans&color=000000&style=flat" alt="miik" />
+<img src="https://komarev.com/ghpvc/?username=swagtin&label=fans&color=000000&style=flat" alt="cortis" />
 </p>
 
 
